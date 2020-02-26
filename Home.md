@@ -8,8 +8,8 @@ Welcome to the GEOL572-GRL wiki!
 
 **Potential research problems/areas**
 
+# Research questions
 # Field trip
 
-# Research questions
 
 # Sources of data
