@@ -6,7 +6,7 @@ Welcome to the GEOL572-GRL wiki!
 
 **Geologic background**
 
-**Potential roadblocks**
+**Potential research problems/areas**
 
 # Field trip
 
