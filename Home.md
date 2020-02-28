@@ -26,7 +26,7 @@ _How much pumping is required for dewatering to occur?_
 
 _What is the effect of tile drains on recharge and nitrate concentrations?_
 * Do tile drains in the area intercept water that would have otherwise contributed to recharge?
-* Do tile drains intercepting nitrogen that would have otherwise reached the aquifer?  This is a possible benefit for people that rely on shallow wells.
+* Do tile drains intercept nitrogen that would have otherwise reached the  shallow aquifer?  This is a possible benefit for people that rely on shallow wells.
 
 # Field trip
 
