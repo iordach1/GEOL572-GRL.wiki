@@ -30,6 +30,8 @@ The Silurian strata are mostly dolomite with fractures, joints, and cavities. Th
 Pennsylvanian bedrock is mainly shale, with some sandstone, siltstone, limestone, and coal. 
 Fractures are not common in the limestones, and the sandstones are discontinuous, so this kind of bedrock is not good for being an effective aquifer.
 
+![](https://github.com/jinyuw3/jw/blob/master/map1.PNG)
+
 **Potential research problems/areas**
 
 # Research questions
@@ -55,3 +57,7 @@ _What is the effect of tile drains on recharge and nitrate concentrations?_
 
 # Sources of data
 # Model Components/Plans
+# Reference
+* https://learn.illinois.edu/pluginfile.php/6058458/mod_resource/content/1/Green%20River%20Lowlands%20ISWS%20Report%202004.pdf
+
+* https://learn.illinois.edu/pluginfile.php/6058506/mod_resource/content/1/Green%20River%20Lowlands%20ISGS%20Report.pdf
