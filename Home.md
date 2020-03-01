@@ -8,6 +8,16 @@ During the remaining 10 week's of the Geology 572 class, our group, composed of 
 
 
 **Geographical background**
+(I have a photo to insert here) 
+
+*Infrastructure of Study Area
+The Green River Lowlands study area is located in northwestern Illinois, extending from the Iowa/Illinois border across the Counties of Whiteside, Lee, Bureau, and Henry. Located in this area are the towns of : Annawan, Erie, Rock Falls, Amboy, Princeton, Walnut, Tampico, Prophetstown, Ohio, Tiskilwa, and Wyanet. The estimated population in this area totals roughly 41,250 people, but this was taken from the 1990 census and may differ slightly now. 
+- include information on dominant industries, land use and land use changes
+
+*Green River Watershed and Climate
+
+
+
 
 
 **Geologic background**
