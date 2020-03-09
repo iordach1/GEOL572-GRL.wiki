@@ -1,7 +1,7 @@
 **Geographical background**
  
 (Today I will have someone from the group help with inserting pictures)
-
+(Will add specific citations tonight. )
 
 The Green River Lowlands study area is located in northwestern Illinois, extending from the Iowa/Illinois border across the Counties of Whiteside, Lee, Bureau, and Henry. Located in this area are the towns of : Annawan, Erie, Rock Falls, Amboy, Princeton, Walnut, Tampico, Prophetstown, Ohio, Tiskilwa, and Wyanet. The estimated population in this area totals roughly 41,250 people, but this was taken from the 1990 census and may differ slightly now. During the field trip, it became quite obvious that the population density was low and that this area is primarily dominated by small towns and supported by an agricultural industry.
 
