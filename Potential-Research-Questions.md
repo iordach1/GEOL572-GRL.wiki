@@ -1,4 +1,4 @@
-**Potential research problems/areas**
+On this page, we detail what we see as the most important questions that we can try to answer with a groundwater model!
 
 # Research questions
 
