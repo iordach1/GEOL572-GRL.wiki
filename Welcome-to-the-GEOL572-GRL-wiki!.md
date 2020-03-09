@@ -7,14 +7,6 @@ _**Daniel edit: I recommend adding images from the reports (cross sections, pote
 During the remaining 10 week's of the Geology 572 class, our group, composed of Jingyu Wang, Vlad Iordache, Anthony Groenewald, and Shaelynn Kaufman are working to establish a groundwater modeling problem that will tackle a relevant hydrogeological issue in the Green River Lowlands geographical area. This Wiki will act as a guide to explain the geographical and geological/hydrogeological history of the study area, potential research areas and ultimately as a guide to the creation and implementation of the groundwater model. 
 
 
-**Geographical background**
- 
-(Today I will have someone from the group help with inserting pictures)
-
-* Infrastructure of Study Area
-The Green River Lowlands study area is located in northwestern Illinois, extending from the Iowa/Illinois border across the Counties of Whiteside, Lee, Bureau, and Henry. Located in this area are the towns of : Annawan, Erie, Rock Falls, Amboy, Princeton, Walnut, Tampico, Prophetstown, Ohio, Tiskilwa, and Wyanet. The estimated population in this area totals roughly 41,250 people, but this was taken from the 1990 census and may differ slightly now. 
-
-In this area, the Illinois State Water Survey maintains ____ water wells that are used to track the depth of the water surface approximately 3 (or more) times per year. 
 
 **Geologic background**
 
