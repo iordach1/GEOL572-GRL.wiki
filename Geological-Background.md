@@ -23,3 +23,4 @@ Pennsylvanian bedrock is mainly shale, with some sandstone, siltstone, limestone
 Fractures are not common in the limestones, and the sandstones are discontinuous, so this kind of bedrock is not good for being an effective aquifer.
 
 ![](https://github.com/jinyuw3/jw/blob/master/map1.PNG)
+![](https://github.com/jinyuw3/jw/blob/master/S%20and%20T.png)
