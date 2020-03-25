@@ -22,4 +22,4 @@ Notable stops along the trip include:
 ![Bed of Green River](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/IMG_1312.JPG)
 
 
-![Anthony swinging over Green River](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/IMG_20200307_154402_1.jpg)
+![Anthony swinging over Green River](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/IMG_20200307_154402.jpg)
