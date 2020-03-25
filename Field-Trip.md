@@ -14,7 +14,7 @@ Notable stops along the trip include:
 # Rock River at Grand Junction
 ![Grand Junction Limestone outcrop [Rock River]](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/IMG_1305.JPG)
 # Irrigation Pump and Center Pivot near Tampico
-![Center Pivot near Tampico](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/IMG_1307_1.JPG)
+![Center Pivot near Tampico](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/IMG_1307.JPG)
 # Hennepin Canal over the Green River
 ![Hennepin Canal over Green River](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/IMG_20200307_154441.jpg)
 
