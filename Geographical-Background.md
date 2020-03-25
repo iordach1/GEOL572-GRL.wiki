@@ -9,8 +9,12 @@ In this area, the topography is characterized well as a two part system - the Gr
 
 In the above figure, two rivers can be seen, both flowing to the southwest towards the Mississippi River. The Green River carries an average discharge that is an order of lower than the Rock River ( i.e. ~ 600 CFS:5300 CFS). These rivers can both act as recharge for the Tampico and Sankoty aquifers in the region. The other noticeable drainage feature is the Hennepin Canal that connects the Rock river to the Illinois River and Mississippi Rivers.   
 
+![Comparison of direct drainage in the area.](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/Fig%202.png)
+
 The climate in the area is a humid continental, which is typical for this region and means that the summers are hot and the winters are cold. Precipitation highs coincide with temperature highs in the area, with the bulk of high precip/temperature occurring between April and October. Most precipitation returns to the rivers through direct runoff. High amounts of precipitation are lost to evapotranspiration. It is only a small portion that is able to infiltrate the ground and become groundwater. 
 
 Soil quality is a matter of concern in the area because the area is primarily used for agriculture, the high spatial variability of soil types/quality in the area lead to lots of irrigation. This is primarily of the fact that this agricultural land is located on an outwash plains, dunes, and tills that drain quickly and do not hold onto moisture well. 
+
+![Well Example 1](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/Well_Stop1.jpg)
 
 In this area, the Illinois State Water Survey maintains 40+ water wells that are used to track the depth of the water surface approximately 3 (or more) times per year. There are many sources of influence for the ground water tables in the area. Industrial/agricultural groundwater pumping is the most significant source of withdrawal in the area. Additionally, many of the people living in rural areas have personal/individual wells. The ISWS works with both the townspeople and farmers to try to better understand their water habits and track the withdrawal of the system. 
