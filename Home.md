@@ -4,7 +4,7 @@ _**Daniel edit: I recommend adding images from the reports (cross sections, pote
 
 # Introduction
 
-During the remaining 10 week's of the Geology 572 class, our group, composed of Jingyu Wang, Vlad Iordache, Anthony Groenewald, and Shaelynn Kaufman are working to establish a groundwater modeling problem that will tackle a relevant hydrogeological issue in the Green River Lowlands geographical area. This Wiki will act as a guide to explain the geographical and geological/hydrogeological history of the study area, potential research areas and ultimately as a guide to the creation and implementation of the groundwater model. This wiki is organized into 7 pages that will tell you about the geographical and geological history, the areas of research interest, the field trip and the groundwater model that we are developing. You can scroll through these using the toolbar on the side of the wiki. 
+During the remaining 10 week's of the Geology 572 class, our group, composed of Jinyu Wang, Vlad Iordache, Anthony Groenewald, and Shaelynn Kaufman are working to establish a groundwater modeling problem that will tackle a relevant hydrogeological issue in the Green River Lowlands geographical area. This Wiki will act as a guide to explain the geographical and geological/hydrogeological history of the study area, potential research areas and ultimately as a guide to the creation and implementation of the groundwater model. This wiki is organized into 7 pages that will tell you about the geographical and geological history, the areas of research interest, the field trip and the groundwater model that we are developing. You can scroll through these using the toolbar on the side of the wiki. 
 
 
 (Lets add a photo here)
