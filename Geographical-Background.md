@@ -18,3 +18,6 @@ Soil quality is a matter of concern in the area because the area is primarily us
 ![Well Example 1](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/Well_Stop1.jpg)
 
 In this area, the Illinois State Water Survey maintains 40+ water wells that are used to track the depth of the water surface approximately 3 (or more) times per year. There are many sources of influence for the ground water tables in the area. Industrial/agricultural groundwater pumping is the most significant source of withdrawal in the area. Additionally, many of the people living in rural areas have personal/individual wells. The ISWS works with both the townspeople and farmers to try to better understand their water habits and track the withdrawal of the system. 
+
+
+( All informations sourced from Burch (2004) and Larson (1995) unless otherwise stated.)
