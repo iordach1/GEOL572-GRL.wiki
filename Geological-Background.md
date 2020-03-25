@@ -31,4 +31,4 @@ Due almost entirely to the influence of glaciers during the Quaternary period le
 
 ![Potentiometric surfaces as of 1995 in the area. ](https://github.com/iordach1/GEOL572-GRL/blob/master/images/field_trip/PotentiometricSurfaces.png)
 
-As of 1995, work done by researchers showed the potentiometric surfaces of the Green River lowlands area. The discharge direction is influenced by the underlying bedrock topography as the glaciers carved it. 
+As of 1995, work done by researchers showed the potentiometric surfaces of the Green River lowlands area. The discharge direction is influenced by the underlying bedrock topography as the glaciers carved it. We will hope to develop a newly informed model of the hydrogeology in the area. 
