@@ -4,6 +4,8 @@ In order to complete the geologic cross sections - an average of 12, but a maxim
 
 ![Map of study area for Green River Lowlands, divided by 6 transects!](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLTransects.png)
 
+![Map of study area for Green River Lowlands, divided by 6 transects!](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/welldatapoints.png)
+
 The following figures are the 6 geologic cross-sections: 
 
 ![Line #1](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLXsection1.png)
