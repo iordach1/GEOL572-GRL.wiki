@@ -18,7 +18,7 @@ The Sankoty aquifer was found to have the following properties:
 * Storage coefficient (S) = 8.3E-7
 * Transmissivity (T) = 40,694 ft^2/d
 
-The thickness of the Tampico ranged from roughly 15 ft to 45ft in the ILWATERS well-log data. The thickness of the Sankoty ranged from roughly 20 ft to 160 ft. Using rough estimates of hydraulic conductivity where T = K*H, hydraulic conductivity of the Tampico (###) and of the Sankoty (###) 
+The thickness of the Tampico ranged from roughly 25 ft to 65ft in the ILWATERS well-log data. The thickness of the Sankoty ranged from roughly 20 ft to 160 ft. Using rough estimates of hydraulic conductivity where T = K*H, hydraulic conductivity of the Tampico (###) and of the Sankoty (###) 
 
 Using the GRL-Model allowed for transmissivity maps to be made. 
 ( insert maps here )
