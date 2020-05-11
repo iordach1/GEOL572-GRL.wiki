@@ -20,7 +20,7 @@ The Sankoty aquifer was found to have the following properties:
 
 The thickness of the Tampico ranged from roughly 25 ft to 65ft in the ILWATERS well-log data. The thickness of the Sankoty ranged from roughly 20 ft to 160 ft. Using rough estimates of hydraulic conductivity where T = K*H, hydraulic conductivity of the Tampico (###) and of the Sankoty (###) 
 
-Using the GRL-Model allowed for transmissivity maps to be made. 
+Using the GRL-Model allowed for transmissivity maps to be made. These transmissivity maps were calculated by using the associated work where we have our analytically derived 
 
 ![](https://github.com/iordach1/GEOL572-GRL/blob/master/images/transmissivitynormal.PNG)
 ![](https://github.com/iordach1/GEOL572-GRL/blob/master/images/transmissivitylogarithmic.PNG)
