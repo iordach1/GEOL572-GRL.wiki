@@ -8,14 +8,14 @@ In order to complete the geologic cross sections - an average of 12, but a maxim
 
 The following figures are the 6 geologic cross-sections: 
 
-![Line #1](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLXsection1.png)
+![Line #1](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/Line1.png)
 
-![Line #2](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLXsection2.png)
+![Line #2](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/Line2.png)
 
-![Line #3](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLXsection3.png)
+![Line #3](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/Line3.png)
 
-![Line #4](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLXsection4.png)
+![Line #4](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/Line4.png)
 
-![Line #5](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLXsection5.png)
+![Line #5](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/line5.png)
 
-![Line #6](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/GRLXsection6.png)
+![Line #6](https://github.com/iordach1/GEOL572-GRL/blob/master/images/GRL_Transects/line6.png)
