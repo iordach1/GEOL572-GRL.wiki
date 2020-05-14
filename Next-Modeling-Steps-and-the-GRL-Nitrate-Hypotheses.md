@@ -25,6 +25,7 @@ It is possible to explore both hypotheses, due to MT3D's ability to not only mod
 10)Transport Observation
 11) Unsaturated Zone
 
+The goal, would be to create a model such as below, that allows us to distribute the contaminant at the surface of the domain and model its transport and interaction with irrigation through well pumpage, through recharge and direct runoff to streams. 
 ![](https://github.com/iordach1/GEOL572-GRL/blob/master/images/examp-transport.PNG)
 
 Finally, based on all the information presented herein, it seems unlikely at this point, that nitrate contamination of the groundwater supply is/should be a  major concern for the citizens/communities of the GRL's. 
