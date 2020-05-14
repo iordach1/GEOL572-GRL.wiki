@@ -25,6 +25,6 @@ It is possible to explore both hypotheses, due to MT3D's ability to not only mod
 10)Transport Observation
 11) Unsaturated Zone
 
-
+![](https://github.com/iordach1/GEOL572-GRL/blob/master/images/examp-transport.PNG)
 
 Finally, based on all the information presented herein, it seems unlikely at this point, that nitrate contamination of the groundwater supply is/should be a  major concern for the citizens/communities of the GRL's. 
