@@ -9,9 +9,20 @@ However, there are two important studies to highlight: Kelly,(1996) and Kelly & 
 Given this, it is important to start thinking about how nitrate transport is and would be modeled within our system. To do this, we would use the 'MT3D-USGS: Groundwater Solute Transport Simulator for MODFLOW' that supports the simulation of contaminant transport through a semi-complex system. One of the main benefits to this program, is that it would allow us to model both of the hypotheses for what is happening to nitrate in our system: 
 - Hypothesis 1: Most of the nitrate being applied to the surface of the field is being transported via direct runoff into the streams/rivers in the GRL.
 - Hypothesis 2: The nitrate that escapes direct runoff, is entering the groundwater system via recharge, but at relatively shallow depths undergoing denitrification and not impacting drinking-water wells. This case also requires that there are not significant/any drinking-water wells pulling from above the denitrification limit. 
-It is possible to explore both hypotheses, due to MT3D's ability to not only model direct runoff contamination of water/fluvial bodies, but also model subsurface chemical reactions. 
+
+It is possible to explore both hypotheses, due to MT3D's ability to not only model direct runoff contamination of water/fluvial bodies, but also model subsurface chemical reactions. In full, MT3D has 11 supported packages and I have listed all of these packages (explanations on the packages that are relevant to GRL: 
+1) Advection - models the dominant process for contaminant transport in the subsurface. It refers to the transport of the contaminant caused by the bulk movement of flowing groundwater.
+2) Basic Transport - basic transport of contaminants through groundwater transport, basically the package that initializes transport.
+3) Dispersion - this package allows for dispersion of the contaminant and controls the vectors of dispersion within the groundwater flow in 3D.
+4) Generalized Conjugate Gradient
+5) Lake
+6) PHT3D-PHREEQC Interface
+7) Streamflow - comprehensive transport by fluvial water and its interaction with groundwater and groundwater recharge areas such as lakes or diversions and overland runoff.
+8) Reaction - has the potential to model the denitrification of the nitrate with depth in our model. (Not 100% sure that reactive transport will not be necessary, but this would be a great place to start. 
+9) Sink and Source Mixing - model component that would be potentially capable of allow us to set the surface as a layer of highly concentrated contaminant and model the mixing through recharge/interaction between the surface and groundwater.
+10)Transport Observation
+11) Unsaturated Zone
 
 
 
-
-Based on all the information presented herein, it seems unlikely at this point, that nitrate contamination of the groundwater supply is/should be a  major concern for the citizens/communities of the GRL's. 
+Finally, based on all the information presented herein, it seems unlikely at this point, that nitrate contamination of the groundwater supply is/should be a  major concern for the citizens/communities of the GRL's. 
