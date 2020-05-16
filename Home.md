@@ -1,6 +1,6 @@
 # Welcome to the GEOL572-GRL wiki!
 
-AUTHOR [From left to right in picture below]: Shaelynn Kaufman, Vlad Iordache, Anthony Groenewold, Jinyu Wang
+AUTHORS [From left to right in picture below]: Shaelynn Kaufman, Vlad Iordache, Anthony Groenewold, Jinyu Wang
 
 # Introduction
 
