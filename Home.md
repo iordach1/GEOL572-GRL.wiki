@@ -1,4 +1,6 @@
-Welcome to the GEOL572-GRL wiki!
+# Welcome to the GEOL572-GRL wiki!
+
+Authors: Anthony Groenewold, Jinyu Wang, Shaelynn Kaufman, Vlad Iordache
 
 # Introduction
 
